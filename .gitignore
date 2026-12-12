@@ -1,0 +1,13 @@
+node_modules/
+dist/
+target/
+data/
+.env*
+*.db*
+*.sqlite*
+*.log
+*.tsbuildinfo
+.DS_Store
+.vscode/
+playwright-report/
+test-results/

@@ -1,0 +1,18 @@
+services:
+  dialgarden:
+    build: .
+    ports:
+      - "127.0.0.1:8313:8313"
+    environment:
+      LOOPBACK_PROXY: "1"
+      APP_PASSWORD: "${APP_PASSWORD:-}"
+      APP_HOST: "${APP_HOST:-}"
+    volumes:
+      - database:/app/data
+    restart: unless-stopped
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+volumes:
+  database:
