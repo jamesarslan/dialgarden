@@ -9,7 +9,7 @@
     "format": "prettier --write src tests index.html vite.config.ts tsconfig.json package.json",
     "test:ui": "npm run build && node tests/browser.mjs"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "private": true,
   "devDependencies": {

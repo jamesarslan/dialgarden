@@ -2,7 +2,7 @@
 
 A hands-on Web Audio groovebox for writing patterns, mixing tracks and exporting music.
 
-[Open the live demo](https://jamesarslan.com/fun/dialgarden/) · [Feature guide](FEATURES.md) · [MIT license](LICENSE)
+[Open the live demo](https://jamesarslan.com/fun/dialgarden/) · [Feature guide](FEATURES.md) · [MITNC-1.0 license](LICENSE)
 
 ![Dialgarden running with example data](docs/preview.webp)
 
@@ -49,4 +49,4 @@ Vite and any static host use browser storage. The Rust server injects a marker i
 
 ## License
 
-MIT © 2026 James Arslan. Third-party dependencies and bundled fonts retain their respective licenses.
+MITNC-1.0 © 2026 James Arslan. Third-party dependencies and bundled fonts retain their respective licenses.
